@@ -19,23 +19,4 @@ Esto confirma que el usuario visitante tiene acceso restringido y puede visualiz
 
 ---
 
- Aportes por integrante  
-
-Johana  
-[Documento con capturas](https://drive.google.com/drive/folders/1FqeadtInbayReN9E6hJU2EPyi-MA8-Dx)  
-
-Fer  
- [Documento con capturas](URL_DEL_DRIVE_DE_FER)  
-
- Ricardo  
- [Documento con capturas](URL_DEL_DRIVE_DE_RICARDO)  
-
-
- Mar  
- [Documento con capturas](URL_DEL_DRIVE_DE_MAR)  
-
-Laura
- [Documento con capturas](URL_DEL_DRIVE_DE_INTEGRANTE5)  
-
-Nico
- [Documento con capturas](URL_DEL_DRIVE_DE_INTEGRANTE6)  
+ Aportes por integrante esta documentado en el readme
