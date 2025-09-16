@@ -24,12 +24,12 @@
 
 ## 🖼️ Capturas Obligatorias
 
-| Paso | Captura | Estado |
-|------|---------|--------|
-| 1 | ![Servicios Apache y MySQL activos](
+ 1° Servicios Apache y MySQL activos(
 <img width="682" height="486" alt="1" src="https://github.com/user-attachments/assets/f77898f1-71f6-4628-afd5-2b3295744dc1" />
-) | ✅ |
-| 2 | ![Base de datos `innovaweb_db` creada](https://drive.google.com/file/d/1jGIRA4FMJ8G70VZGVpuUeT3aHhRp9Joo/view?usp=drive_link) | ✅ |
+) 
+ 2°  Base de datos `innovaweb_db` creada (
+<img width="805" height="583" alt="2" src="https://github.com/user-attachments/assets/51385f8f-db4a-447a-bfb7-bdca9aa8a3eb" />
+)
 | 3 | ![Carpeta `innovaweb` en /var/www/html/](https://drive.google.com/file/d/1dfm7iTlhr3ucqvTi1NltEVEZoJ3SdS2l/view?usp=drive_link) | ✅ |
 | 4 | ![Instalador con título "InnovaWeb"](https://drive.google.com/file/d/196IuDpiPLmW8jU6RBWlw4PSvHXEU7Odd/view?usp=drive_link) | ✅ |
 | 5 | ![Personalizador con título y descripción](https://drive.google.com/file/d/1NtR2sOv753CYMOJtCng2hJ9f8ub8KjAN/view?usp=drive_link) | ✅ |
