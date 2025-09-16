@@ -26,7 +26,9 @@
 
 | Paso | Captura | Estado |
 |------|---------|--------|
-| 1 | ![Servicios Apache y MySQL activos](https://drive.google.com/file/d/1zqtWDnK8dyi7Yzdk8nfxzyC-eS36GozW/view?usp=drive_link) | ✅ |
+| 1 | ![Servicios Apache y MySQL activos](
+<img width="682" height="486" alt="1" src="https://github.com/user-attachments/assets/f77898f1-71f6-4628-afd5-2b3295744dc1" />
+) | ✅ |
 | 2 | ![Base de datos `innovaweb_db` creada](https://drive.google.com/file/d/1jGIRA4FMJ8G70VZGVpuUeT3aHhRp9Joo/view?usp=drive_link) | ✅ |
 | 3 | ![Carpeta `innovaweb` en /var/www/html/](https://drive.google.com/file/d/1dfm7iTlhr3ucqvTi1NltEVEZoJ3SdS2l/view?usp=drive_link) | ✅ |
 | 4 | ![Instalador con título "InnovaWeb"](https://drive.google.com/file/d/196IuDpiPLmW8jU6RBWlw4PSvHXEU7Odd/view?usp=drive_link) | ✅ |
