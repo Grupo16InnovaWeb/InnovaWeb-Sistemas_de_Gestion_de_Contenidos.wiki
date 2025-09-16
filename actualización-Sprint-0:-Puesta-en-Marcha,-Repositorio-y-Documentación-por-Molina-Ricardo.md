@@ -24,16 +24,14 @@
 
 ## 🖼️ Capturas Obligatorias
 
-## 🖼️ Capturas Obligatorias
-
 | # | Evidencia | Estado | Captura |
 |---|---|---|---|
 | 1 | 🛠️ Servicios Apache y MySQL activos | ✅ | ![Servicios Apache MySQL](https://github.com/user-attachments/assets/f15a7625-9361-4e04-b66a-dc43ddc2f3fc) |
 | 2 | 🗄️ Base de datos `innovaweb_db` creada | ✅ | ![Base de datos](https://github.com/user-attachments/assets/6123ec35-4a8f-4e89-b0ec-c1848298ee6a) |
-| 3 | 📁 Carpeta `innovaweb` en /var/www/html/ | ✅ | ![Carpeta innovaweb](url-captura-3) |
-| 4 | 🌐 Instalador con título "InnovaWeb" | ✅ | ![Instalador WordPress](url-captura-4) |
-| 5 | ⚙️ Personalizador con título y descripción | ✅ | ![Personalizador](url-captura-5) |
-| 6 | 🖥️ Escritorio de WordPress (wp-admin) | ✅ | ![Escritorio WordPress](url-captura-6) |
+| 3 | 📁 Carpeta `innovaweb` en /var/www/html/ | ✅ | ![Carpeta innovaweb](https://github.com/user-attachments/assets/1949ebf6-93bf-4733-ae0c-9cee406ba9d5) |
+| 4 | 🌐 Instalador con título "InnovaWeb" | ✅ | ![Instalador WordPress](https://github.com/user-attachments/assets/d63619a7-edc4-4a36-b42b-a8e70c3d70bf) |
+| 5 | ⚙️ Personalizador con título y descripción | ✅ | ![Personalizador](https://github.com/user-attachments/assets/6bdd146a-0bd9-41be-90d3-aa7cb417967e) |
+| 6 | 🖥️ Escritorio de WordPress (wp-admin) | ✅ | ![Escritorio WordPress](https://github.com/user-attachments/assets/89431ebf-14fb-44a6-ae81-b2189cc35864) |
 
 ## 🔐 Accesos
 - 🌐 URL Local: `http://localhost/innovaweb`
@@ -44,10 +42,4 @@
 ---
 
 **Estado del Sprint:** ✅ COMPLETADOr)
-
-<img width="480" height="65" alt="3" src="https://github.com/user-attachments/assets/a0edf67b-7ed1-4ade-9c07-5d4cdf60c529" />
-<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/4621cdfb-44ae-4cdb-b63a-33d599b553e4" />
-<img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/ee7cdae6-015c-40e1-a323-07f4efaddc55" />
-<img width="805" height="583" alt="2" src="https://github.com/user-attachments/assets/486967f4-d6c6-4094-a528-3b05ece06be5" />
-<img width="682" height="486" alt="1" src="https://github.com/user-attachments/assets/48edcb1f-076c-4e6a-b5d3-4708bcde6182" />
 
