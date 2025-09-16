@@ -24,16 +24,16 @@
 
 ## 🖼️ Capturas Obligatorias
 
- 1° Servicios Apache y MySQL activos(
-<img width="682" height="486" alt="1" src="https://github.com/user-attachments/assets/f77898f1-71f6-4628-afd5-2b3295744dc1" />
-) 
- 2°  Base de datos `innovaweb_db` creada (
-<img width="805" height="583" alt="2" src="https://github.com/user-attachments/assets/51385f8f-db4a-447a-bfb7-bdca9aa8a3eb" />
-)
-| 3 | ![Carpeta `innovaweb` en /var/www/html/](https://drive.google.com/file/d/1dfm7iTlhr3ucqvTi1NltEVEZoJ3SdS2l/view?usp=drive_link) | ✅ |
-| 4 | ![Instalador con título "InnovaWeb"](https://drive.google.com/file/d/196IuDpiPLmW8jU6RBWlw4PSvHXEU7Odd/view?usp=drive_link) | ✅ |
-| 5 | ![Personalizador con título y descripción](https://drive.google.com/file/d/1NtR2sOv753CYMOJtCng2hJ9f8ub8KjAN/view?usp=drive_link) | ✅ |
-| 6 |![ Escritorio de WordPress](https://drive.google.com/file/d/1jqCXyf1KXXtrI884tn-DSxCHB1desHiN/view?usp=drive_link) (wp-admin) | ✅ |
+| # | Evidencia | Estado | Captura |
+|---|---|---|---|
+| 1 | 🛠️ Servicios Apache y MySQL activos | ✅ | ![Servicios Apache MySQL](
+<img width="682" height="486" alt="1" src="https://github.com/user-attachments/assets/f15a7625-9361-4e04-b66a-dc43ddc2f3fc" />
+) |
+| 2 | 🗄️ Base de datos `innovaweb_db` creada | ✅ | ![Base de datos](url-captura-2) |
+| 3 | 📁 Carpeta `innovaweb` en /var/www/html/ | ✅ | ![Carpeta innovaweb](url-captura-3) |
+| 4 | 🌐 Instalador con título "InnovaWeb" | ✅ | ![Instalador WordPress](url-captura-4) |
+| 5 | ⚙️ Personalizador con título y descripción | ✅ | ![Personalizador](url-captura-5) |
+| 6 | 🖥️ Escritorio de WordPress (wp-admin) | ✅ | ![Escritorio WordPress](url-captura-6) |
 
 ## 🔐 Accesos
 - 🌐 URL Local: `http://localhost/innovaweb`
