@@ -29,7 +29,7 @@
 | # | Evidencia | Estado | Captura |
 |---|---|---|---|
 | 1 | 🛠️ Servicios Apache y MySQL activos | ✅ | ![Servicios Apache MySQL](https://github.com/user-attachments/assets/f15a7625-9361-4e04-b66a-dc43ddc2f3fc) |
-| 2 | 🗄️ Base de datos `innovaweb_db` creada | ✅ | ![Base de datos](url-captura-2) |
+| 2 | 🗄️ Base de datos `innovaweb_db` creada | ✅ | ![Base de datos](https://github.com/user-attachments/assets/6123ec35-4a8f-4e89-b0ec-c1848298ee6a) |
 | 3 | 📁 Carpeta `innovaweb` en /var/www/html/ | ✅ | ![Carpeta innovaweb](url-captura-3) |
 | 4 | 🌐 Instalador con título "InnovaWeb" | ✅ | ![Instalador WordPress](url-captura-4) |
 | 5 | ⚙️ Personalizador con título y descripción | ✅ | ![Personalizador](url-captura-5) |
