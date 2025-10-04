@@ -17,39 +17,17 @@ Infraestructura técnica sólida y mantenible.
 
 3. Estructura del Sitio
 
-Inicio → Página principal con destacados.
-
-Productos → Catálogo con filtros y búsqueda.
-
-Mi Cuenta → Login/registro y gestión de perfil.
-
-Carrito → Ítems seleccionados, checkout y pago.
-
-Administrador → Gestión de usuarios, productos, pedidos y reportes.
-
-Contacto → Información y soporte.
-
-4. Plan de Menú
-
 Inicio
-
-Productos
-
-Mi Cuenta
-
-Carrito
-
-Administrador
-
+Presentacion
+Integrantes / CV de cada integrante subido individualmente
+Tecnologías
+Experiencia laboral 
 Contacto
 
-5. Responsabilidades del Equipo  
 
-| Integrante | Rol | Tareas asignadas |
-|------------|-----|------------------|
-| Fer        | Administrador del repositorio | Control de versiones, commits y ramas |
-| Ricardo    | Documentación | Wiki, README.md, evidencias |
-| Johana     | Instalación y configuración | XAMPP, phpMyAdmin, base de datos |
-| Mar        | Creación de usuarios | Usuario admin, pruebas de acceso |
-| Laura | Testing | Pruebas funcionales, reporte de errores |
-| Nico | Diseño y front-end | Maquetación, estilos y usabilidad |
+Roles del Equipo:
+
+Johana Acosta: Desarrollo de Frontend, pag Inicio, Contacto y cv
+
+Fernando: Pag Presentazión, tegnologías y cv 
+Pedro: Gestión de Base de Datos, pag de experiencia Laboral y cv 
