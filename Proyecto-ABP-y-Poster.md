@@ -1,1 +1,3 @@
+El grupo InnovaWeb presenta el documento ABP y el póster final del proyecto, donde se detallan los objetivos, el proceso de desarrollo, las herramientas utilizadas y los resultados alcanzados. Ambos materiales reflejan el trabajo colaborativo y la integración de conocimientos técnicos aplicados durante el proyecto. A continuación, se adjuntan los enlaces correspondientes para su revisión y evaluación.
+
 [Link de drive](https://drive.google.com/drive/u/0/folders/1H1lcFlUHWtjc5OBU7SavBoNiVdiVNvv4)
